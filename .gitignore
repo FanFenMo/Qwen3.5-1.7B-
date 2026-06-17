@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+*.log
+CACHE/
+data/app.db
+data/*.db
+data/*.db-*
+data/notes/
+logs/
+models/
+outputs/
+dist/
+build/
+release/
+*.spec

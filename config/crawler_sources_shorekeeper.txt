@@ -1,0 +1,7 @@
+# 守岸人资料爬虫示例源。每行一个 URL。
+# 使用时建议先少量抓取，确认清洗效果后再扩大范围。
+https://wutheringwaves.fandom.com/wiki/Shorekeeper
+https://wutheringwaves.fandom.com/zh/wiki/%E5%AE%88%E5%B2%B8%E4%BA%BA
+https://wutheringwaves.fandom.com/wiki/Black_Shores
+https://wuthering.gg/characters/shorekeeper
+https://wutheringwaves.kurogames.com/p/en/produce.html

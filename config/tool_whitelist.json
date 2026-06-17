@@ -1,0 +1,13 @@
+{
+  "safe_directories": [
+    "data",
+    "data/notes",
+    "docs"
+  ],
+  "allowed_open_paths": [
+    "README.md",
+    "docs/course_project_report.md"
+  ],
+  "max_list_items": 40
+}
+
